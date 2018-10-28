@@ -4,7 +4,7 @@ As usual, we will use `#` to denote sudo rights (root), and `$` to denote regula
 
 * A working Ubuntu installation (I used Ubuntu 18.10)
 * An iso-file of an Ubuntu flavour (I chose Ubuntu 18.10, but this also worked with LUbuntu 18.04)
-* A free usb port and a usb key with at least 8 GByte of storage space (will all be wiped !)
+* A free usb port and a usb key with at least 8 GB of storage space (will all be wiped !)
 * Installing the utilities
   * CUBIC: Custom Ubuntu ISO creator
     ```bash
