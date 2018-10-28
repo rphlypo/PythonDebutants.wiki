@@ -82,6 +82,9 @@ As usual, we will use `#` to denote sudo rights (root), and `$` to denote regula
   echo changed working directory back to $HOME
   ```
 
+<script src="https://gist.github.com/rphlypo/5a61e4c34f1d9a0315cf196ed5e9b014.js"></script>
+
+
 ### Making the custom USB iso-image
 
 * in the terminal where everyone has been given rights to use X, invoke cubic
@@ -92,7 +95,7 @@ As usual, we will use `#` to denote sudo rights (root), and `$` to denote regula
     * point to your downloaded Ubuntu image
     * rename the Release Name if you'd like so
     * after copying and extracting the files, you will be taken to a `#chroot` running Ubuntu locally
-        * drag-and-drop `install.sh` (get it here) on the chroot console
+        * drag-and-drop `install.sh` (get it [here](https://gist.github.com/rphlypo/5a61e4c34f1d9a0315cf196ed5e9b014)) on the chroot console
        ```bash
        # bash install.sh
        ```
