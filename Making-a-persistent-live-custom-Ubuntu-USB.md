@@ -22,7 +22,7 @@ As usual, we will use `#` to denote sudo rights (root), and `$` to denote regula
   ```bash
   $ xhost +
   ```
-* create a file `install.sh` with the following content:
+* create a file `install.sh` with the following content (get it [here](https://gist.github.com/rphlypo/5a61e4c34f1d9a0315cf196ed5e9b014)):
   ```bash
   #!/bin/bash
 
@@ -81,9 +81,6 @@ As usual, we will use `#` to denote sudo rights (root), and `$` to denote regula
   cd $HOME
   echo changed working directory back to $HOME
   ```
-
-<script src="https://gist.github.com/rphlypo/5a61e4c34f1d9a0315cf196ed5e9b014.js"></script>
-
 
 ### Making the custom USB iso-image
 
