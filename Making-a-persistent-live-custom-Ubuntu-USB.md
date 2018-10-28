@@ -101,16 +101,15 @@ As usual, we will use `#` to denote sudo rights (root), and `$` to denote regula
 
 ### Writing the freshly brewn iso-image to a usb stick
 
-* now invoke mkusb
-  ```bash
-  $ mkusb
-  ```
-    * use `dbus` when requested
-    * options : 
-        * `install (i)`
-        * `persistent live (p)`
-        * On a 16GB USB stick I chose 50% of usage for the operating system, 50% of mass storage (available under windows and linux, may come in handy !) 
-        * I did not check any additional installs such as `usb-pack-efi`
-        * be patient and wait (yes, it is a little more than 5 seconds &hellip;)
+```bash
+$ mkusb
+```
+* use `dbus` when requested
+* options : 
+    * `install (i)`
+    * `persistent live (p)`
+    * On a 16GB USB stick I chose 50% of usage for the operating system, 50% of mass storage (available under windows and linux, may come in handy !) 
+    * I did not check any additional installs such as `usb-pack-efi`
+    * be patient and wait (yes, it is a little more than 5 seconds &hellip;)
  
 
