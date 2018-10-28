@@ -1,7 +1,3 @@
-# Pedagogic material
-
-## Creation of the persistent live Ubuntu USB keys
-
 ### Prerequisites
 
 As usual, we will use `#` to denote sudo rights (root), and `$` to denote regular user rights at the prompt
